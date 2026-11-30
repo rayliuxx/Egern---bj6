@@ -6,7 +6,7 @@ icon: "car"
 scriptings:
   - generic:
       name: "beijing-tail-limit-6"
-      script_url: "https://https://raw.githubusercontent.com/rayliuxx/Egern---bj6/refs/heads/main/beijing-tail-limit-6.js"
+      script_url: "https://raw.githubusercontent.com/rayliuxx/Egern---bj6/refs/heads/main/beijing-tail-limit-6.js"
       update_interval: 86400
       timeout: 20
 
