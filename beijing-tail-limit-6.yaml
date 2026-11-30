@@ -1,0 +1,15 @@
+name: "北京尾号限行助手（京牌6）"
+description: "手动查看今天和明天的北京机动车尾号限行状态，自动识别法定节假日及周末调休。"
+author: "Custom"
+icon: "car"
+# 将下一行替换为你上传到 GitHub 后的 JS Raw 地址。
+scriptings:
+  - generic:
+      name: "beijing-tail-limit-6"
+      script_url: "https://raw.githubusercontent.com/你的GitHub用户名/你的仓库/main/beijing-tail-limit-6.js"
+      update_interval: 86400
+      timeout: 20
+
+widgets:
+  - name: "北京尾号限行助手"
+    script_name: "beijing-tail-limit-6"
